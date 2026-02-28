@@ -1,6 +1,4 @@
-# Local development on Mac
-
-Since https://github.com/zhangstevenunity/PTOAS/pull/143 and https://github.com/huawei-csl/PTOAS/releases/tag/20260228, can test the non-NPU part of pto-dsl on Mac natively
+Can test the non-NPU part of pto-dsl on Mac natively, since https://github.com/zhangstevenunity/PTOAS/pull/143 and https://github.com/huawei-csl/PTOAS/releases/tag/20260228, 
 
 
 ```bash
